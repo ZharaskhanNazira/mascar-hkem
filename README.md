@@ -20,7 +20,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/known--answer%20tests-4%2C658%20passed-brightgreen?style=flat-square" alt="4,658 known-answer tests passed">
   <img src="https://img.shields.io/badge/replay-no%20board%20needed-brightgreen?style=flat-square" alt="Replay without the board">
-  <img src="https://img.shields.io/github/repo-size/ZharaskhanNazira/mascar-hkem?style=flat-square&label=repository" alt="Repository size">
+  <img src="https://img.shields.io/badge/measurements-231%20files%20%C2%B7%20144%20MB-0B5FA5?style=flat-square" alt="231 measurement files, 144 MB">
   <img src="https://img.shields.io/github/last-commit/ZharaskhanNazira/mascar-hkem?style=flat-square" alt="Last commit">
 </p>
 
