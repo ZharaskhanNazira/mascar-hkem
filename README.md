@@ -1,16 +1,64 @@
-# MaSCAR-HKEM
+<h1 align="center">MaSCAR-HKEM</h1>
 
-**Protection of the long-term keys of a hybrid post-quantum key encapsulation mechanism on a resource-constrained device**
+<p align="center">
+  <b>Protection of the long-term keys of a hybrid post-quantum key encapsulation mechanism on a resource-constrained device</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ML--KEM--768-FIPS%20203-0B5FA5?style=flat-square" alt="ML-KEM-768, FIPS 203">
+  <img src="https://img.shields.io/badge/Curve-GOST%20R%2034.10--2012%20(GC256B)-8A2BE2?style=flat-square" alt="Curve of GOST R 34.10-2012, GC256B">
+  <img src="https://img.shields.io/badge/Hash-GOST%20R%2034.11--2012-8A2BE2?style=flat-square" alt="Hash function of GOST R 34.11-2012">
+  <img src="https://img.shields.io/badge/Masking-first%20order-2E8B57?style=flat-square" alt="First-order masking">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Raspberry%20Pi%205-Cortex--A76-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi 5">
+  <img src="https://img.shields.io/badge/Debian-13-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian 13">
+  <img src="https://img.shields.io/badge/C11-GCC%2014.2-00599C?style=flat-square&logo=c&logoColor=white" alt="C11, GCC 14.2">
+  <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11">
+  <img src="https://img.shields.io/badge/Jupyter-6%20notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Six Jupyter notebooks">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/known--answer%20tests-4%2C658%20passed-brightgreen?style=flat-square" alt="4,658 known-answer tests passed">
+  <img src="https://img.shields.io/badge/replay-no%20board%20needed-brightgreen?style=flat-square" alt="Replay without the board">
+  <img src="https://img.shields.io/github/repo-size/ZharaskhanNazira/mascar-hkem?style=flat-square&label=repository" alt="Repository size">
+  <img src="https://img.shields.io/github/last-commit/ZharaskhanNazira/mascar-hkem?style=flat-square" alt="Last commit">
+</p>
+
+<p align="center">
+  <a href="#-data">Data</a> ·
+  <a href="#-main-results">Main results</a> ·
+  <a href="#%EF%B8%8F-what-limits-the-protection">Limits</a> ·
+  <a href="#-frozen-configuration">Configuration</a> ·
+  <a href="#-repository-layout">Layout</a> ·
+  <a href="#-running-the-notebooks">Running</a> ·
+  <a href="#%EF%B8%8F-figure-index">Figures</a> ·
+  <a href="#-references">References</a>
+</p>
+
+---
 
 MaSCAR-HKEM is a method for a responder that serves many key pairs of a hybrid key encapsulation mechanism on a small device. The hybrid combines ML-KEM-768 (FIPS 203) [1] with a key agreement on the 256-bit curve of GOST R 34.10-2012 (parameter set GC256B, p = 2²⁵⁶ − 617) [5, 6, 8] and derives the session key with the hash function of GOST R 34.11-2012 [7]. Both long-term secrets, the secret of ML-KEM-768 and the scalar of the curve key, exist only as three additive shares that are replaced every 10 ms. The lattice part runs on first-order masked gadgets, the product on the curve is computed share by share on one public doubling chain, a value-density controller decides under a byte budget which share states are worth keeping, and every reply leaves 620 µs after processing began. The outputs are those of the standards: the method changes how the keys are stored and processed, not the algorithms.
 
 All numbers in this repository were measured by native programs on one Raspberry Pi 5. The six notebooks hold the complete pipeline with their saved outputs, and they run again from the stored measurements without the board.
 
+<table align="center">
+  <tr>
+    <td align="center"><b>−1.57 %</b><br><sub>CPU per request against the same service<br>without retained shares, 95 % CI [−1.59, −1.55]</sub></td>
+    <td align="center"><b>−22.1 %</b><br><sub>from the share-wise product on the curve,<br>cheaper on 66 of 66 schedules</sub></td>
+    <td align="center"><b>18.9–27.2 %</b><br><sub>cheaper than four share-based<br>schemes of the literature</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>10.63 ms</b><br><sub>oldest stored representation<br>at a refresh period of 10 ms</sub></td>
+    <td align="center"><b>0 of 1,591,467</b><br><sub>simulated values depend on a long-term secret<br>(value model, two runs)</sub></td>
+    <td align="center"><b>4,658 / 0</b><br><sub>tests and checks against the specifications<br>passed / failed</sub></td>
+  </tr>
+</table>
+
 <p align="center">
   <img src="figures/2_mascar_hkem_architecture.png" width="94%" alt="Internal architecture of MaSCAR-HKEM">
 </p>
 
-## Data
+## 📦 Data
 
 The repository contains one primary data set measured in this work, two public sets of test vectors and one set of reference records generated here. No other external data were used. Every measurement file has a SHA-256 record in `dataset/provenance/run01/`, written when the file was mirrored from the board; every test-vector file is listed in `dataset/provenance/dataset_manifest.csv` with its source address, revision, retrieval time, size, digest and licence. The notebooks verify these digests before they read a file.
 
@@ -37,7 +85,7 @@ A session is one process that enrols 64 key pairs and serves 1,000 complete hybr
   <img src="figures/1_data_preparation.png" width="94%" alt="Preparation of the inputs before the method runs">
 </p>
 
-## Main results
+## 📊 Main results
 
 All configurations served the same 66 reserved schedules; configurations with a byte budget ran at 32, 64 and 128 KiB. Processor time is the time of the serving thread over the whole request phase divided by the number of requests, so it includes every timer-driven action of a scheme. The last column is the relative difference of mean processor time of MaSCAR-HKEM against the scheme on identical schedules (negative: the method is cheaper); the 95 % cluster-bootstrap intervals are at most ±0.06 percentage points wide and are listed in `artifacts/nb06_all_schemes_summary.csv`.
 
@@ -114,7 +162,7 @@ With the same curve evaluation and without the three protections, stored shares 
   <img src="figures/5_equal_memory.png" width="62%" alt="Processor time per request against the byte budget">
 </p>
 
-## What limits the protection
+## ⚠️ What limits the protection
 
 * The retained state is visible in the power telemetry of the board: requests served from stored shares and requests that derive them differ by 34.7 mW and 34.6 mW of mean core-rail power in campaigns A and B under the frozen release rule, and by 19.2 mW and 19.5 mW with replies held busy. The sensor is readable only by accounts of the group that owns the device.
 * In the transition model of the simulation, 522 register updates of the masked lattice operations depend on the secret, because the compiler reuses registers without regard to shares. Removing them needs assembly with a fixed register plan, which was not written.
@@ -123,7 +171,7 @@ With the same curve evaluation and without the three protections, stored shares 
 * The classical component is not post-quantum. The hash function of GOST R 34.11-2012 is not among the functions that NIST SP 800-227 [9] approves for combining shared secrets, so conformance is claimed for the ML-KEM component only.
 * One board, one compiler, one library and synthetic schedules; no second platform and no external data set were available.
 
-## Frozen configuration
+## 🔒 Frozen configuration
 
 | Element | Value | Chosen by |
 |---|---|---|
@@ -139,7 +187,7 @@ With the same curve evaluation and without the three protections, stored shares 
 
 The configuration is stored in `support/configs/frozen_model.yaml` with the SHA-256 digests of the harness sources and of the binary; 43 configurations were tried on development data before the freeze, and none after it.
 
-## Repository layout
+## 📁 Repository layout
 
 ```
 notebooks/   six notebooks with their saved outputs (run in numerical order)
@@ -158,7 +206,7 @@ support/     configurations and the C sources of the harness
 | `05_proposed_model_development_and_ablations` | the method, two propositions with an exhaustive check, retention rule, ablations, component decisions, sensitivity to the period, release rule, encapsulation, freeze |
 | `06_frozen_evaluation_statistics_and_publication_results` | 66 reserved schedules for all schemes, hypotheses H1–H8, frozen variants, release rule, timing and simulation of the frozen binary, telemetry campaigns A and B, comparison at equal memory, energy by processing path |
 
-## Running the notebooks
+## 🚀 Running the notebooks
 
 ```bash
 git clone --depth 1 https://github.com/ZharaskhanNazira/mascar-hkem.git
@@ -173,7 +221,7 @@ jupyter lab notebooks/
 * **New measurements.** Set `PI_SETUP_DIR` to a folder that holds an `ssh_config` for the alias named in `support/configs/experiment.yaml` and, for the steps that fix the frequency governor, `private/credentials.json`. The board needs GCC, OpenSSL 3.5 and a copy of mlkem-native [4] under `Native/vendor/mlkem-native` in its working folder. A collection whose record exists is never repeated, so new measurements require a new `run_id` in the configuration.
 * Three values cannot be read without the board and are taken from the stored tables in replay: the platform passport (notebook 01), the attribution of flagged instructions to functions of the binary (notebook 04) and the access rights of the sensors (notebook 06).
 
-## Figure index
+## 🖼️ Figure index
 
 | File | Content | Notebook |
 |---|---|---|
@@ -191,7 +239,7 @@ jupyter lab notebooks/
 | `S6` | cost of the protected schemes | 04 |
 | `S7`–`S9` | retention rule by family; sensitivity to half-life and period; frozen candidate by family | 05 |
 
-## References
+## 📚 References
 
 1. National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism Standard*; FIPS 203; 2024. https://doi.org/10.6028/NIST.FIPS.203
 2. National Institute of Standards and Technology. *ACVP-Server: Automated Cryptographic Validation Protocol server and generated test vectors*. https://github.com/usnistgov/ACVP-Server (commit 975de31eb83d87039ec88934fdc47d8c312b892d).
