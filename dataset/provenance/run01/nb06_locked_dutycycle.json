@@ -1,0 +1,8 @@
+{
+  "collection": "locked_dutycycle",
+  "started_utc": "2026-12-15T22:56:31+00:00",
+  "sha256": {
+    "locked_dutycycle.csv": "436b3bf94effc10651198368745fc7a33664ffee7cbe3a3db2d7731dab198c7c",
+    "locked_dutycycle_requests.csv": "4e6c4eac40a655fb60bb1df339fea9d4d47a42bd6099474de7c184c9f9e461d5"
+  }
+}

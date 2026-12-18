@@ -1,0 +1,7 @@
+Scheme,Requests served from retained secret state (%),Memory for key state (KiB),"Unshared secret (bytes, time average)",Erasures of expired state per session
+Reconstruction from the seed,0.0,6.0,6254.172727272728,0.0
+Expanded key,100.0,152.0,155648.0,0.0
+Permanently expanded state,100.0,486.0,102400.0,0.0
+"Bounded retention, 10 ms lifetime, 32 KiB",29.263636363636365,36.59848484848485,11663.869696969698,78.15151515151516
+"Bounded retention, 10 ms lifetime, 64 KiB",37.61212121212122,69.18181818181819,14861.0,322.57575757575756
+"Bounded retention, 10 ms lifetime, 128 KiB",38.224242424242426,132.16477272727272,15728.690909090908,610.2121212121212

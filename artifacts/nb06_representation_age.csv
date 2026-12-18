@@ -1,0 +1,6 @@
+Quantity,Median over sessions,95th percentile,Maximum
+Oldest stored representation (ms),10.624982,10.6254066,10.625858
+Largest lateness of a tick (µs),625.583,627.0224000000001,645.699
+Largest lateness of an expiry (µs),0.0,9622.82005,9999.981
+Refreshes on the time base per session,988.0,2303.799999999999,2452.0
+Erasures of expired share state per session,0.0,56.0,57.0

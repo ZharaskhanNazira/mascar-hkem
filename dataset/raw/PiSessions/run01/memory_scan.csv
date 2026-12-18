@@ -1,0 +1,51 @@
+configuration,scheme,refresh,shares,pattern,requests,copies
+"Reconstruction from the seed",seed_only,use,2,Seed d,200,1
+"Reconstruction from the seed",seed_only,use,2,Rejection value z,200,1
+"Reconstruction from the seed",seed_only,use,2,Encoded secret vector,200,0
+"Reconstruction from the seed",seed_only,use,2,Decoded secret vector,200,0
+"Reconstruction from the seed",seed_only,use,2,Scalar of the curve key,200,1
+"Expanded key",expanded_api,use,2,Seed d,200,0
+"Expanded key",expanded_api,use,2,Rejection value z,200,1
+"Expanded key",expanded_api,use,2,Encoded secret vector,200,1
+"Expanded key",expanded_api,use,2,Decoded secret vector,200,0
+"Expanded key",expanded_api,use,2,Scalar of the curve key,200,1
+"Permanently expanded state",expanded_cached,use,2,Seed d,200,0
+"Permanently expanded state",expanded_cached,use,2,Rejection value z,200,1
+"Permanently expanded state",expanded_cached,use,2,Encoded secret vector,200,0
+"Permanently expanded state",expanded_cached,use,2,Decoded secret vector,200,1
+"Permanently expanded state",expanded_cached,use,2,Scalar of the curve key,200,1
+"Bounded retention, 10 ms lifetime",plain_retention,use,2,Seed d,200,1
+"Bounded retention, 10 ms lifetime",plain_retention,use,2,Rejection value z,200,2
+"Bounded retention, 10 ms lifetime",plain_retention,use,2,Encoded secret vector,200,0
+"Bounded retention, 10 ms lifetime",plain_retention,use,2,Decoded secret vector,200,1
+"Bounded retention, 10 ms lifetime",plain_retention,use,2,Scalar of the curve key,200,1
+"Key encrypted in memory",shielded,use,2,Seed d,200,0
+"Key encrypted in memory",shielded,use,2,Rejection value z,200,0
+"Key encrypted in memory",shielded,use,2,Encoded secret vector,200,0
+"Key encrypted in memory",shielded,use,2,Decoded secret vector,200,0
+"Key encrypted in memory",shielded,use,2,Scalar of the curve key,200,0
+"Secret-memory mapping",secret_mapping,use,2,Seed d,200,0
+"Secret-memory mapping",secret_mapping,use,2,Rejection value z,200,1
+"Secret-memory mapping",secret_mapping,use,2,Encoded secret vector,200,1
+"Secret-memory mapping",secret_mapping,use,2,Decoded secret vector,200,0
+"Secret-memory mapping",secret_mapping,use,2,Scalar of the curve key,200,1
+"Shares stored, no refresh",masked_retention,none,2,Seed d,200,0
+"Shares stored, no refresh",masked_retention,none,2,Rejection value z,200,0
+"Shares stored, no refresh",masked_retention,none,2,Encoded secret vector,200,0
+"Shares stored, no refresh",masked_retention,none,2,Decoded secret vector,200,0
+"Shares stored, no refresh",masked_retention,none,2,Scalar of the curve key,200,0
+"Shares stored, refresh at every use",masked_retention,use,2,Seed d,200,0
+"Shares stored, refresh at every use",masked_retention,use,2,Rejection value z,200,0
+"Shares stored, refresh at every use",masked_retention,use,2,Encoded secret vector,200,0
+"Shares stored, refresh at every use",masked_retention,use,2,Decoded secret vector,200,0
+"Shares stored, refresh at every use",masked_retention,use,2,Scalar of the curve key,200,0
+"Masked, secret vector from the seed",masked_seed,use,2,Seed d,200,0
+"Masked, secret vector from the seed",masked_seed,use,2,Rejection value z,200,0
+"Masked, secret vector from the seed",masked_seed,use,2,Encoded secret vector,200,0
+"Masked, secret vector from the seed",masked_seed,use,2,Decoded secret vector,200,0
+"Masked, secret vector from the seed",masked_seed,use,2,Scalar of the curve key,200,0
+"Masked, full reconstruction",masked_seed_full,use,2,Seed d,200,0
+"Masked, full reconstruction",masked_seed_full,use,2,Rejection value z,200,0
+"Masked, full reconstruction",masked_seed_full,use,2,Encoded secret vector,200,0
+"Masked, full reconstruction",masked_seed_full,use,2,Decoded secret vector,200,0
+"Masked, full reconstruction",masked_seed_full,use,2,Scalar of the curve key,200,0

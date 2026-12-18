@@ -1,0 +1,8 @@
+{
+  "collection": "locked_abrupt",
+  "started_utc": "2026-12-15T22:23:59+00:00",
+  "sha256": {
+    "locked_abrupt.csv": "e7245e23f3f394fd9f814dacb145ccdc049b9d1db07deed5ecd4cb2fcccad5fc",
+    "locked_abrupt_requests.csv": "02f82936328ea5a7ab8564e5ce3d5a05bea3d99f059a9a7b7ce9fe48a5c34842"
+  }
+}

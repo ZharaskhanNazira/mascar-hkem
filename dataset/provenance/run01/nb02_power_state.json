@@ -1,0 +1,8 @@
+{
+  "collection": "power_state",
+  "started_utc": "2026-12-15T15:27:19+00:00",
+  "sha256": {
+    "power_state_samples.csv": "241ab6c3f54f306022da7ccd31fd113ce74f39a5ab735b8afee3c28d153beaf5",
+    "power_state_blocks.csv": "bc4974b23ff3137f77ee5407140f4a52312238671da7a657ba80a094bfa63429"
+  }
+}

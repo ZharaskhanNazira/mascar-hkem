@@ -1,0 +1,12 @@
+Check,Result
+Unshared copies in writable memory: seed d,0
+Unshared copies in writable memory: rejection value z,0
+Unshared copies in writable memory: encoded secret vector,0
+Unshared copies in writable memory: decoded secret vector,0
+Unshared copies in writable memory: scalar of the curve key,0
+Non-zero stack bytes left after: masked decapsulation,0
+Non-zero stack bytes left after: masked encapsulation,0
+Non-zero stack bytes left after: masked derivation of the secret vector from the seed,0
+Non-zero stack bytes left after: masked key generation,0
+Non-zero stack bytes left after: share-wise product on the curve and combiner,0
+Non-zero stack bytes left after: product on the curve by independent passes and combiner,0

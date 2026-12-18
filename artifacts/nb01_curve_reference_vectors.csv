@@ -1,0 +1,8 @@
+Records,Number,Produced by,Checked against
+"Field arithmetic: product, sum, difference, inverse",400,Exact integers,Reference by definition
+Scalar arithmetic modulo r,300,Exact integers,Reference by definition
+"Scalar multiplication from one, two and three shares",182,"Exact integers, affine formulas","Key agreements of the board library, recomputed below"
+Points that must be rejected,3,Construction,Curve equation and range of the coordinates
+Key agreement of the board library,200,OpenSSL 3.5.7 9 Jun 2026,Exact integers: 200 of 200 agree
+Hash function: examples of the standard,2,"GOST R 34.11-2012, examples 1 and 2",Workstation library: 2 of 2 agree
+Hash function: messages of 0 to 512 bytes,149,LibreSSL 3.3.6,Second implementation; lengths cover every position within a block and the block boundaries

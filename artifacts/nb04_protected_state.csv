@@ -1,0 +1,10 @@
+Scheme,Mask randomness per request (KiB),"Unshared secret (bytes, time average)",Memory for key state (KiB),Oldest representation (ms)
+Reconstruction from the seed (unprotected),0.0,6254.1606060606055,6.0,0.0
+Permanently expanded state (unprotected),0.0,102400.0,486.0,0.0
+Key encrypted in memory,16.0,335.3909090909091,1176.0,0.0
+Secret-memory mapping,0.0,155648.0,152.0,0.0
+"Shares stored, no refresh",108.35407788825758,0.0,462.1941287878788,1244.315313969697
+"Shares stored, refresh at every use",109.99472656249999,0.0,462.1941287878788,1124.8114858484848
+"Masked, secret vector from the seed",132.10940755208333,0.0,398.0,1124.9396122727273
+"Masked, full reconstruction",152.35943418560606,0.0,12.0,1125.1988074545454
+"Masked, secret vector from the seed, share-wise product",132.14067234848483,0.0,398.0,1124.2465485454545

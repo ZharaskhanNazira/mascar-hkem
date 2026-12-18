@@ -1,0 +1,4 @@
+metric,unit,n,min,p25,median,p75,p99,p999,max
+clock_successive_difference,ns,1000000,18,37,37,37,38,38,59500
+cycle_counter_successive_reads,cycles,100000,74,74,74,75,76,76,112
+user_cycles_per_millisecond,kHz,500,2333922,2394606,2398270,2398272,2398318,2398320,2398320

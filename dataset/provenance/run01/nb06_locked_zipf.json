@@ -1,0 +1,8 @@
+{
+  "collection": "locked_zipf",
+  "started_utc": "2026-12-15T21:51:34+00:00",
+  "sha256": {
+    "locked_zipf.csv": "69fbe36a9b3b1d35f7b190bda6d8337cc8988c449d0345836ec032becabf7bcc",
+    "locked_zipf_requests.csv": "62648cf8c39bd9667f7db5839fd0de6f35e999bd92cc098a197ee6d7e70be9d3"
+  }
+}

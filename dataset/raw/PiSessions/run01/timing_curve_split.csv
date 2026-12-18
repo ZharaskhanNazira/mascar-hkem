@@ -1,0 +1,5 @@
+test,n_per_class,mean_class0_cycles,mean_class1_cycles,difference_cycles,t_all,t_cropped,crop_cycles,sd_cropped_cycles
+"Identical classes, one fixed point and one fixed scalar (A/A control)",20000,1230630.050,1230634.521,4.471,1.559,1.928,1231098,249.351
+"Fixed versus random valid points",20000,1230656.435,1230659.875,3.440,1.147,0.723,1231149,258.953
+"Fixed versus random scalars",20000,1230656.306,1230658.722,2.415,0.800,1.844,1231146,264.517
+"Positive control: a chain of multiplications added to one class",20000,1230666.222,1230979.624,313.402,104.051,100.466,1231374,281.417

@@ -1,0 +1,44 @@
+operation,iterations,median_cycles,p25_cycles,p75_cycles,mean_cycles,random_bytes
+"Unprotected key generation",20000,47787,47765,47809,47787.8,0.0
+"Unprotected encapsulation",20000,53986,53960,54015,53988.5,0.0
+"Unprotected decapsulation",20000,68541,68510,68572,68541.6,0.0
+"Unprotected decapsulation with a retained public record",20000,36326,36308,36346,36328.2,0.0
+"Unprotected encapsulation with a retained public record",20000,21012,21000,21030,21016.5,0.0
+"Public record from the encapsulation key",20000,31450,31431,31470,31451.3,0.0
+"Masked decapsulation",20000,318250,317350,318515,317409.8,109648.0
+"Masked encapsulation",20000,159020,158850,159213,159424.7,53712.1
+"Masked derivation of the secret vector from the seed",20000,67086,66956,67319,67953.4,25536.0
+"Masked key generation",20000,153156,152909,156705,154186.3,46272.0
+"Refresh of two stored shares",20000,2630,2561,6506,4113.9,1584.0
+"Refresh of three stored shares",20000,9087,9014,9141,8222.7,3168.0
+"Working pair from two stored shares",20000,2597,2551,6494,4095.6,1584.0
+"Working pair from three stored shares",20000,3243,3193,7139,4733.4,1584.0
+"Storing a derived pair as three shares",20000,9402,9333,9453,8530.4,3168.0
+"Expansion of the third share from its seed",20000,3883,3875,3885,3881.0,0.0
+"Refresh of two stored shares and the seed of the third",20000,11532,11437,15359,13009.1,1616.0
+"Working pair from two stored shares and the seed of the third",20000,7098,7032,10977,8576.9,1584.0
+"Storing a derived pair as two shares and a seed",20000,7685,7606,11562,9188.9,1616.0
+"Refresh of the stored seed and rejection value, three shares",20000,184,182,185,308.3,128.0
+"Working pair of 32 shared bytes",20000,110,108,110,139.9,32.0
+"Uniform masks modulo q for one secret vector",20000,1603,1553,5535,3117.2,1584.0
+"Masked permutation",20000,9257,9235,9290,9934.8,4800.0
+"Masked binomial sampling of one polynomial",20000,8829,4956,8922,7000.4,2112.0
+"Masked interval test of one polynomial",20000,13542,9620,13583,11996.2,2464.0
+"Curve: 100 field multiplications",20000,13445,13445,13445,13445.5,0.0
+"Curve: validation of a received point",20000,578,577,579,578.0,0.0
+"Curve: unprotected scalar multiplication",20000,607075,606754,607451,607098.0,0.0
+"Curve: scalar blinded by a 128-bit multiple of the group order",20000,907186,906860,907786,907278.9,16.0
+"Curve: additive splitting with independent passes, two shares",20000,1193260,1192868,1193433,1193020.2,0.0
+"Curve: additive splitting with independent passes, three shares",20000,1776745,1776129,1777365,1776755.9,0.0
+"Curve: doubling chain of a point",20000,450815,450690,450939,450811.5,0.0
+"Curve: share-wise evaluation on a chain, two shares",20000,382004,381924,382087,382005.5,0.0
+"Curve: share-wise evaluation on a chain, three shares",20000,572562,572255,572764,572531.2,0.0
+"Curve: share-wise scalar multiplication, two shares",20000,832905,832743,833078,832948.6,32.0
+"Curve: share-wise scalar multiplication, three shares",20000,1023547,1023330,1023772,1023585.0,32.0
+"Curve: affine coordinates of the result",20000,37059,37056,37062,37059.3,0.0
+"Curve: refresh of two stored scalar shares",20000,147,147,147,179.0,32.0
+"Curve: refresh of three stored scalar shares",20000,258,258,261,320.0,64.0
+"Curve: working pair from two stored scalar shares",20000,152,151,153,182.8,32.0
+"Curve: working pair from three stored scalar shares",20000,185,183,186,216.2,32.0
+"Combiner with the hash function of GOST R 34.11-2012",20000,11848,11833,11865,11850.6,0.0
+"Combiner with SHA3-256",20000,2033,2024,2041,2032.3,0.0

@@ -1,0 +1,7 @@
+Operation,Median (cycles),IQR (cycles),Relative to unprotected decapsulation
+Unprotected key generation,47787.0,44.0,0.697203133890664
+Unprotected encapsulation,53986.0,55.0,0.7876453509578208
+Unprotected decapsulation,68541.0,62.0,1.0
+Unprotected decapsulation with a retained public record,36326.0,38.0,0.5299893494404809
+Unprotected encapsulation with a retained public record,21012.0,30.0,0.3065610364599291
+Public record from the encapsulation key,31450.0,39.0,0.45884944777578385

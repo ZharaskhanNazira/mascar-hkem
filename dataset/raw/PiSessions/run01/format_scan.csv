@@ -1,0 +1,16 @@
+configuration,scheme,refresh,shares,pattern,requests,copies
+"Three stored shares",masked_retention,periodic,3,Seed d,200,0
+"Three stored shares",masked_retention,periodic,3,Rejection value z,200,0
+"Three stored shares",masked_retention,periodic,3,Encoded secret vector,200,0
+"Three stored shares",masked_retention,periodic,3,Decoded secret vector,200,0
+"Three stored shares",masked_retention,periodic,3,Scalar of the curve key,200,0
+"Two stored shares and the seed of a third",masked_retention,periodic,3c,Seed d,200,0
+"Two stored shares and the seed of a third",masked_retention,periodic,3c,Rejection value z,200,0
+"Two stored shares and the seed of a third",masked_retention,periodic,3c,Encoded secret vector,200,0
+"Two stored shares and the seed of a third",masked_retention,periodic,3c,Decoded secret vector,200,0
+"Two stored shares and the seed of a third",masked_retention,periodic,3c,Scalar of the curve key,200,0
+"Two stored shares",masked_retention,periodic,2,Seed d,200,0
+"Two stored shares",masked_retention,periodic,2,Rejection value z,200,0
+"Two stored shares",masked_retention,periodic,2,Encoded secret vector,200,0
+"Two stored shares",masked_retention,periodic,2,Decoded secret vector,200,0
+"Two stored shares",masked_retention,periodic,2,Scalar of the curve key,200,0

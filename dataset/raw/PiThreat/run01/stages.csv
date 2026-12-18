@@ -1,0 +1,12 @@
+stage,dependence,median_cycles,p25_cycles,p75_cycles
+"Reconstruction of the key pair from the seed","secret, non-linear (seed expansion)",48015,47964,48072
+"Hash check of the decapsulation key","public",8694,8681,8707
+"Ciphertext decoding and forward transform","public",4560,4555,4566
+"Inner product with the secret vector and inverse transform","secret, linear",2163,2156,2167
+"Message decoding","secret, non-linear",316,315,317
+"Hash G of message and key hash","secret, non-linear",1056,1050,1061
+"Expansion of the public matrix","public",22936,22894,22985
+"Noise sampling (PRF and binomial sampler)","secret, non-linear",7364,7357,7371
+"Matrix-vector products, additions and message embedding","secret, linear",9913,9906,9921
+"Compression and ciphertext comparison","secret, non-linear",2926,2924,2928
+"Rejection hash J and selection","secret, non-linear",8774,8761,8787

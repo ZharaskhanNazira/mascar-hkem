@@ -1,0 +1,16 @@
+Variant,Change,"CPU per request (µs), mean ± SD",Δ against the method (%),CI low (%),CI high (%),Schedules with the method cheaper
+MaSCAR-HKEM,frozen configuration,532.8 ± 11.7,0.0,0.0,0.0,n/a
+Without retained share state,comparator of H2,542.1 ± 4.0,1.750471182706459,1.7305554698744305,1.7700308967934713,54/66
+Whole key states by recency,retention rule of version 1,539.6 ± 15.0,1.2701418268531883,1.2506701534208635,1.2905365601805792,57/66
+Stored shares: two stored shares and the seed of a third,other share format,534.9 ± 12.4,0.3997149907633224,0.387387214219464,0.4121646379596777,65/66
+Stored shares: two stored shares,other share format,528.1 ± 11.2,-0.8900856558636483,-0.9083409411979668,-0.8723801812846734,0/66
+No refresh on a time base,stored representations are never replaced,527.4 ± 11.6,-1.0213276170472074,-1.0380516511983782,-1.0047741637743757,0/66
+Refresh at use in addition,refresh at every use and at every tick,535.4 ± 10.8,0.48325585142308114,0.46601031041039415,0.5001637014363103,66/66
+Half the period,period 5 ms,537.9 ± 12.4,0.9548846792638344,0.9371723887260103,0.9721559638485533,66/66
+Lifetime of one period,unused state erased at the first tick,537.9 ± 13.2,0.9598498827016355,0.9400809477792843,0.9790332284259051,57/66
+Unbounded lifetime,unused state is refreshed forever,533.5 ± 11.2,0.12408060642563612,0.105937776683665,0.14181085304529883,47/66
+No release rule,release rule switched,530.5 ± 11.8,-0.43102946020169286,-0.4471537979879345,-0.4152675510068146,0/66
+"Release, busy waiting",replies held busy,628.3 ± 2.2,17.919259014734124,17.899372858607084,17.939646520951687,66/66
+"Unprotected retention, same controller",no share-based processing,313.7 ± 9.7,-41.11896610280296,-41.13302508876251,-41.10492075321853,0/66
+Product on the curve by independent passes,one complete pass per share,684.2 ± 11.9,28.419510711457697,28.40152297898969,28.43754660793978,66/66
+Combiner with SHA3-256,another hash function in the combiner,528.5 ± 11.6,-0.8195615108102738,-0.8368856954458317,-0.8022405302750311,0/66

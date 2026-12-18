@@ -1,0 +1,12 @@
+Handling of the stored shares,Field,Values readable per period,Sequences examined,"Revealing, a reading in every period","Revealing, a reading in every second period",Shortest revealing sequence (readings)
+"Three stored shares, sum of masks formed first, masked working pair",integers modulo q,13,7797153,0,0,none
+"Three stored shares, masks subtracted one after another",integers modulo q,13,7797153,16956,0,3
+"Three stored shares, working pair without a fresh mask",integers modulo q,10,1800000,87971,0,2
+"Two stored shares, masked working copy",integers modulo q,8,425984,74254,0,2
+"Two stored shares, used directly",integers modulo q,5,31250,13396,0,2
+"Two stored shares and the seed of a third, masked working pair",integers modulo q,13,7797153,0,0,none
+"Three stored shares, sum of masks formed first, masked working pair",bits,13,7797153,0,0,none
+"Three stored shares, masks subtracted one after another",bits,13,7797153,16956,0,3
+"Three stored shares, working pair without a fresh mask",bits,10,1800000,87971,0,2
+"Two stored shares, masked working copy",bits,8,425984,74254,0,2
+"Two stored shares, used directly",bits,5,31250,13396,0,2

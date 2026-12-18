@@ -1,0 +1,8 @@
+{
+  "collection": "simulation_decaps_run1",
+  "started_utc": "2026-12-15T18:12:32+00:00",
+  "sha256": {
+    "simulation_decaps_run1.csv": "e50b8b3e44046f83a72b41631685f9744e713fb0553961fd764389eab68dd256",
+    "simulation_decaps_run1_series.csv": "c2671b2b36cef673090bfca35f6104a05db5f4f04f4e190a9c79deef22773ace"
+  }
+}

@@ -1,0 +1,6 @@
+record,size_bytes,n,min_ns,median_ns,p99_ns,max_ns,value
+timing,32,5000,37,56,593,12259,0
+timing,1418,5000,5777,6074,6112,36240,0
+timing,4096,5000,16629,16888,16908,35593,0
+ones_fraction,1048576,1,0,0,0,0,0.500152707
+byte_chi_square,1048576,1,0,0,0,0,231.715820

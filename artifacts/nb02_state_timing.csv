@@ -1,0 +1,3 @@
+Response class,Requests,P1 (µs),Q1 (µs),Median (µs),Q3 (µs),P99 (µs)
+Retained key,19850,33.87,35.167,35.222,35.278,36.037
+Reconstruction from the seed,20150,53.852,55.13,55.185,55.241,57.926

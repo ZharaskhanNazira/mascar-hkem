@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_abrupt",
+  "started_utc": "2026-12-15T20:08:30+00:00",
+  "sha256": {
+    "dev_stage2_abrupt.csv": "b1984d572cb90396e001f6ce15c64263ee95791e31b99617ade8f2c1e9557031",
+    "dev_stage2_abrupt_requests.csv": "39ca2098cfa8391994e752d3435ee9b5a5c8982fb5d37dd5a6dbe8188ce1ab7a"
+  }
+}

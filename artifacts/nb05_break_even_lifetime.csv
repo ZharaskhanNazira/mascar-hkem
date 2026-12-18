@@ -1,0 +1,4 @@
+Format of the stored shares,"Derivation and storage, D (cycles)","One refresh, r (cycles)","Break-even lifetime, K (periods)",Lifetime at the period of the method (ms)
+Three stored shares,76483.79999999999,8222.7,10,100
+Two stored shares and the seed of a third,77142.29999999999,13009.1,6,60
+Two stored shares,72067.29999999999,4113.9,18,180

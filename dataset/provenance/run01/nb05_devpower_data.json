@@ -1,0 +1,8 @@
+{
+  "collection": "devpower_data",
+  "started_utc": "2026-12-15T21:08:49+00:00",
+  "sha256": {
+    "devpower_data_samples.csv": "bb13d94450dc2e9bf3e6c21801c0c15238133883201d7e4f8b1382cab56eb2ea",
+    "devpower_data_blocks.csv": "fe035698b66fcdf83d64cc68a22fac8fdbbe0fa8b3d091151125778598d1a73e"
+  }
+}

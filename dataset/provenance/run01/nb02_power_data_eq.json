@@ -1,0 +1,8 @@
+{
+  "collection": "power_data_eq",
+  "started_utc": "2026-12-15T15:22:08+00:00",
+  "sha256": {
+    "power_data_eq_samples.csv": "600917c4df6b88dcb0bf3da2503986a849b04e140c2549118af82b642d99c6df",
+    "power_data_eq_blocks.csv": "46deb2837550008ca54c88f5fd3c9eac760720a9140b4fb3bbcf726631d81a65"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "collection": "locked_uniform",
+  "started_utc": "2026-12-15T21:35:15+00:00",
+  "sha256": {
+    "locked_uniform.csv": "67b11fb0578b246395224d47321def5a8ce4eb2aa3735c8c455210802ed0a95c",
+    "locked_uniform_requests.csv": "02fac1050f536e62a77386934944fbba911355bdd60502766be79c53c8bfa70b"
+  }
+}

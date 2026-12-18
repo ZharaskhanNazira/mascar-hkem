@@ -1,0 +1,6 @@
+scheme,refresh,shares,pattern,requests,copies
+masked_retention,periodic,3,Seed d,200,0
+masked_retention,periodic,3,Rejection value z,200,0
+masked_retention,periodic,3,Encoded secret vector,200,0
+masked_retention,periodic,3,Decoded secret vector,200,0
+masked_retention,periodic,3,Scalar of the curve key,200,0

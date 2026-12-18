@@ -1,0 +1,8 @@
+{
+  "collection": "locked_poisson",
+  "started_utc": "2026-12-15T21:43:25+00:00",
+  "sha256": {
+    "locked_poisson.csv": "a1790d6edfa8909ae2d54ee2da677ad6298d4c42331c26e56e2163c72080ee41",
+    "locked_poisson_requests.csv": "8314fb2ee86d64b9b3b7381d722b01f4a722ae199ad4fac6f0cc41f66b987d09"
+  }
+}

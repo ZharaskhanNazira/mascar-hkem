@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_bursty",
+  "started_utc": "2026-12-15T19:55:10+00:00",
+  "sha256": {
+    "dev_stage2_bursty.csv": "1cec7607a7b7ef7bed65d6c5a16f02a4dd7d116d8c0813f5fa4acbd06e4b8790",
+    "dev_stage2_bursty_requests.csv": "6cb44f7bf57989f41ecf513bb4deafa87b1c1e8df2ca1cc641724685fe362b4e"
+  }
+}

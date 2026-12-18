@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_zipf",
+  "started_utc": "2026-12-15T19:50:40+00:00",
+  "sha256": {
+    "dev_stage2_zipf.csv": "8053ecd67a3eeecf70ddf05f3e6139b6f43723def98f1cb20d8523c64ce3029c",
+    "dev_stage2_zipf_requests.csv": "88d4d82902b950a1f4a8829fbeab42ae2d637e5191845531c5005835d850beb0"
+  }
+}

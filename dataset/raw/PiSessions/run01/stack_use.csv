@@ -1,0 +1,7 @@
+operation,stack_bytes_used,bytes_scrubbed,nonzero_bytes_left
+"Masked decapsulation",29568,40960,0
+"Masked encapsulation",22384,40960,0
+"Masked derivation of the secret vector from the seed",8304,40960,0
+"Masked key generation",20368,40960,0
+"Share-wise product on the curve and combiner",3760,40960,0
+"Product on the curve by independent passes and combiner",3520,40960,0

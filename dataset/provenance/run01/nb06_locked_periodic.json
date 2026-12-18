@@ -1,0 +1,8 @@
+{
+  "collection": "locked_periodic",
+  "started_utc": "2026-12-15T22:07:44+00:00",
+  "sha256": {
+    "locked_periodic.csv": "72f0486dc2f756d55a18c834fbf39e6459185e094e130e0d5a14e4d268129dce",
+    "locked_periodic_requests.csv": "45993ec02975517376493b2922359ff95d03a532938b41a1fbd4b488caf855d8"
+  }
+}

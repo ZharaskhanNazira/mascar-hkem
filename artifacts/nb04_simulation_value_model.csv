@@ -1,0 +1,10 @@
+Operation,Trials per run,Instructions per execution,Not aligned (%),Samples that must not depend on a secret,Value model: run 1,Value model: run 2,Value model: both runs
+"Refresh and working pair of the stored lattice shares, two stored shares",100,11440,40.48951048951049,6808,0,0,0
+"Refresh and working pair of the stored lattice and byte shares, three stored shares",100,27206,56.465485554657064,11844,0,0,0
+"Refresh and working pair of the stored scalar shares, two stored shares",100,1003,4.586241276171486,957,0,0,0
+"Refresh and working pair of the stored scalar shares, three stored shares",100,1052,6.55893536121673,983,0,0,0
+Masked derivation of the secret vector from the seed,100,162261,40.34919050172253,96782,0,7,0
+Masked decapsulation of the lattice component,100,795755,34.9331138352885,516867,8,10,0
+"Product on the curve, share-wise on a common chain",100,998293,0.0009015389269483008,965533,4,12,0
+"Product on the curve, independent passes per share",100,1354895,0.0,1322173,14,15,0
+Control: masked derivation compiled without the order barrier,100,158695,41.02271653171177,93586,1701,1710,775

@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_hotcold",
+  "started_utc": "2026-12-15T20:17:28+00:00",
+  "sha256": {
+    "dev_stage2_hotcold.csv": "514c174bd1be63d8f2ff3447c739562bf70cb8e6171acf5e70c8a730020605f9",
+    "dev_stage2_hotcold_requests.csv": "bd8562bbf0eb8577cfb8c459443e900420e9b87edb549da4da8d8cdd384278ea"
+  }
+}

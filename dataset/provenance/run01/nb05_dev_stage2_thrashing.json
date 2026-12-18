@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_thrashing",
+  "started_utc": "2026-12-15T20:13:00+00:00",
+  "sha256": {
+    "dev_stage2_thrashing.csv": "744bc4887c82bb99c759e147bd8095c9da0ecdac086b2f21dd72ed3d796be18e",
+    "dev_stage2_thrashing_requests.csv": "173192ea3bbcda2fab2f83d38c603771f4d72030c3e5ac19eca723924cef45e9"
+  }
+}

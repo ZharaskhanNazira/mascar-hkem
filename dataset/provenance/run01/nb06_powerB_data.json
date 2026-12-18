@@ -1,0 +1,8 @@
+{
+  "collection": "powerB_data",
+  "started_utc": "2026-12-16T01:09:36+00:00",
+  "sha256": {
+    "powerB_data_samples.csv": "e03a0a210ee0a51afa74b29a432cd47bba2339e9fb65b5f561390a1a9d0cf1aa",
+    "powerB_data_blocks.csv": "ab168553ee186a04b8b0056ed273c64fd2f5023da40356c196115d6b4179270c"
+  }
+}

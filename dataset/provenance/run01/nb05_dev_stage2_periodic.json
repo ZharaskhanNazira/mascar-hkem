@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_periodic",
+  "started_utc": "2026-12-15T19:59:32+00:00",
+  "sha256": {
+    "dev_stage2_periodic.csv": "498766a8fd6ac259dd11bc4acea2ee297295a22195eaf7c63724ef28172224d1",
+    "dev_stage2_periodic_requests.csv": "2f465bcd18d659040d3463a9fcab8ccdaa25db02ad9b01fbf1a00b2ef594dc4a"
+  }
+}

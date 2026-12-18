@@ -1,0 +1,113 @@
+method_name: MaSCAR-HKEM
+frozen_utc: '2026-12-15T21:33:55+00:00'
+parameter_set: ML-KEM-768
+share_format: '3'
+working_shares: 2
+periods_between_readings_covered: 1
+retention_rule: density
+halflife_requests: 32
+refresh: periodic
+period_ms: 10
+lifetime_periods: 10
+lifetime_rule: sliding
+release_us: 620
+release_wait: sleep
+release_candidate_us: 620
+arena_bytes:
+- 32768
+- 65536
+- 131072
+share_processing: sequential
+arguments:
+  decapsulation: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=sleep
+  comparator: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=public policy=density halflife=32
+    release_us=620 wait=sleep
+  encapsulation: scheme=masked_retention op=encaps arena={arena} policy=density halflife=32
+  encapsulation_comparator: scheme=masked_seed_full op=encaps
+optional_profiles:
+  busy_release: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=busy
+  refresh_at_use: scheme=masked_retention arena={arena} shares=3 refresh=use_periodic period_ms=10 tiers=all policy=density
+    halflife=32 lifetime_ms=100 rule=sliding release_us=620 wait=sleep
+  three_share_storage: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density
+    halflife=32 lifetime_ms=100 rule=sliding release_us=620 wait=sleep
+variants:
+- name: Without retained share state
+  change: comparator of H2
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=public policy=density halflife=32
+    release_us=620 wait=sleep
+- name: Whole key states by recency
+  change: retention rule of version 1
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=lru lifetime_ms=100
+    rule=sliding release_us=620 wait=sleep
+- name: 'Stored shares: two stored shares and the seed of a third'
+  change: other share format
+  arguments: scheme=masked_retention arena={arena} shares=3c refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=60 rule=sliding release_us=620 wait=sleep
+- name: 'Stored shares: two stored shares'
+  change: other share format
+  arguments: scheme=masked_retention arena={arena} shares=2 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=180 rule=sliding release_us=620 wait=sleep
+- name: No refresh on a time base
+  change: stored representations are never replaced
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=none period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=sleep
+- name: Refresh at use in addition
+  change: refresh at every use and at every tick
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=use_periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=sleep
+- name: Half the period
+  change: period 5 ms
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=5.0 tiers=all policy=density halflife=32
+    lifetime_ms=50.0 rule=sliding release_us=620 wait=sleep
+- name: Lifetime of one period
+  change: unused state erased at the first tick
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=10 rule=sliding release_us=620 wait=sleep
+- name: Unbounded lifetime
+  change: unused state is refreshed forever
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    release_us=620 wait=sleep
+- name: No release rule
+  change: release rule switched
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding
+- name: Release, busy waiting
+  change: replies held busy
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=busy
+- name: Unprotected retention, same controller
+  change: no share-based processing
+  arguments: scheme=plain_retention arena={arena} lifetime_ms=10 rule=fixed policy=density halflife=32
+- name: Product on the curve by independent passes
+  change: one complete pass per share
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=sleep ecmode=split
+- name: Combiner with SHA3-256
+  change: another hash function in the combiner
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=sleep kdf=sha3
+- name: Lattice component alone
+  change: no classical component
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=all policy=density halflife=32
+    lifetime_ms=100 rule=sliding release_us=620 wait=sleep profile=pq
+- name: Lattice component alone, without retained share state
+  change: no classical component, comparator of H2
+  arguments: scheme=masked_retention arena={arena} shares=3 refresh=periodic period_ms=10 tiers=public policy=density halflife=32
+    release_us=620 wait=sleep profile=pq
+telemetry_variant: hmasked
+harness:
+  sources:
+    mascar_core.h: ba6134900cb69743ddd6cac7492ce4a23f8d40ce4b6fbdbe028963db0f663184
+    mascar_ec.h: 9678a19694b8e7aa1ed9daf52deebcefc69db6218b63b89f0b8af1b62938a9b6
+    mascar_service.c: 3e9e84d869a1a29d70d447494f7d56257b0eac520f63df82717dc9367245db3d
+  compiler_flags: -O3 -std=c11 -Wall -Wextra -march=armv8.2-a+crypto -DMC_SEQUENTIAL_SHARES -g
+  binary_sha256: b3cfcf43567bf51eb0fec3e60e7bca96fd7a7b2d194d3c2e659b414e5ae256f9
+profile: hybrid
+curve: GC256B
+curve_evaluation: share-wise on a common doubling chain
+combiner_hash: GOST R 34.11-2012, 256-bit digest
+development:
+  schedules: 33
+  configurations_tried: 43

@@ -1,0 +1,8 @@
+{
+  "collection": "powerA_state_busy",
+  "started_utc": "2026-12-16T00:46:54+00:00",
+  "sha256": {
+    "powerA_state_busy_samples.csv": "e176155e6d6a4fe4391c994fc766a89ed558c2ace0ccc7f9a670b84b99a4c1fa",
+    "powerA_state_busy_blocks.csv": "b35d1b205c7233139f8726520f09fb87170eda340770cbab451b3da432dd5436"
+  }
+}

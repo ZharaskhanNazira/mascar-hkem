@@ -1,0 +1,13 @@
+Configuration,Requests served from retained secret state (%),Memory for key state (KiB),"Unshared secret (bytes, time average)",Oldest representation (ms),Mask randomness per request (KiB)
+Reconstruction from the seed,0.0,6.0,6254.142424242425,0.0,0.0
+Expanded key,100.0,152.0,155648.0,0.0,0.0
+Permanently expanded state,100.0,486.0,102400.0,0.0,0.0
+"Bounded retention, 10 ms lifetime",35.03636363636364,79.28551136363636,14084.53888888889,10.374221,0.0
+Key encrypted in memory,100.0,1176.0,335.3893939393939,0.0,16.0
+Secret-memory mapping,100.0,152.0,155648.0,0.0,0.0
+"Shares stored, no refresh",95.0,463.5625,0.0,3700.656421,108.35787464488635
+"Shares stored, refresh at every use",95.0,463.5625,0.0,3700.656338,109.99850408380681
+"Masked, secret vector from the seed",0.0,398.0,0.0,3700.684369,132.10941642992427
+"Masked, full reconstruction",0.0,12.0,0.0,3700.735354,152.35944306344697
+Without retained share state,0.0,89.46117424242425,0.0,10.625574,133.6225245620265
+MaSCAR-HKEM,65.95555555555556,92.22064393939394,0.0,10.625858,121.67588778409092

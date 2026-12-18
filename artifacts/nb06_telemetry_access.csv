@@ -1,0 +1,3 @@
+Sensor,Access rights,Readable by the account of the service,Readable by an account outside the group
+Power telemetry (firmware interface device),"crw-rw----, owner root, group video",yes,no
+Processor temperature (system file),readable by all accounts,yes,yes

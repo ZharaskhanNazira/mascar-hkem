@@ -1,0 +1,8 @@
+{
+  "collection": "state",
+  "started_utc": "2026-12-15T15:11:42+00:00",
+  "sha256": {
+    "state.csv": "1dbb2adade54af96e50e60748f138d5ed6a82b23ee88a7640f17af799197ef8c",
+    "state_histogram.csv": "6b19b83607c591db9d5b602215a82e5703f9d16168fee5ca6334eceba83903dc"
+  }
+}

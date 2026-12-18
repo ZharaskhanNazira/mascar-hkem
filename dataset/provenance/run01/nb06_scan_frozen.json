@@ -1,0 +1,8 @@
+{
+  "collection": "scan_frozen",
+  "started_utc": "2026-12-15T23:22:00+00:00",
+  "sha256": {
+    "scan_frozen.csv": "21ce88e71b586190c0d976fcf92b7d6d3c6fad43d3a022ebf5323b50aa03b36c",
+    "stack_frozen.csv": "562a2ef7a66cbc9348909856c65d08d46b4d9da27e96f6d3f90024676f5f46d6"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "collection": "devpower_state_busy_free",
+  "started_utc": "2026-12-15T21:24:28+00:00",
+  "sha256": {
+    "devpower_state_busy_free_samples.csv": "c3f77ecf0a1f6d119fc6e210b1d7cf94d9cacec1f0902d5e28b2881292a96953",
+    "devpower_state_busy_free_blocks.csv": "8ca05e0c3dd0188796cf30c2b2bee0f313a6783e594dde6828953a743d47fa07"
+  }
+}

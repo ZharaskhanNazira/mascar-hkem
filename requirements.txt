@@ -1,0 +1,9 @@
+# Python 3.11; versions used to execute the notebooks
+numpy==1.26.4
+pandas==3.0.2
+scipy==1.17.1
+matplotlib==3.10.9
+PyYAML==6.0.3
+pillow==12.2.0
+jupyterlab==4.5.6
+ipykernel==7.2.0

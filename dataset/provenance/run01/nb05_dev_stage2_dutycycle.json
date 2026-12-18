@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_dutycycle",
+  "started_utc": "2026-12-15T20:26:21+00:00",
+  "sha256": {
+    "dev_stage2_dutycycle.csv": "b3d2ecec6c4b61906272831a7e9b72f47a0ec1b7752f6d78a7da334974b8cdf0",
+    "dev_stage2_dutycycle_requests.csv": "51362ce11a5d7c9829ea71f6db9ca7201f160b4154b8df5efc329e713f0d7db7"
+  }
+}

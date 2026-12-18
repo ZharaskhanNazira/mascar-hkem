@@ -1,0 +1,17 @@
+Quantity,Value,Unit
+"Sampler iteration period (three queries), median",7.2549235,ms
+"Sampler iteration period, 95th percentile",7.266839200000001,ms
+"Duration of one single-channel query, median",2.737746,ms
+"Duration of a complete snapshot of all channels, median",22.3578725,ms
+Quantisation step of core-rail current,8.929999999999882,mA
+Quantisation step of core-rail voltage,0.2684999999998938,mV
+Quantisation step of processor temperature,0.55,°C
+"Core-rail power, idle, mean",0.8871311307729104,W
+"Core-rail power, one core decapsulating, mean",1.9583723066037628,W
+"5 V input voltage, idle, mean",5.073006392251816,V
+"5 V input voltage, one core decapsulating, mean",5.072321791767554,V
+"Noise of one-second block means, idle",3.046744291786968,mW
+"Noise of one-second block means, one core decapsulating",321.37559897554627,mW
+Lag-1 autocorrelation of idle samples,0.02389807408135423,dimensionless
+Processor temperature rise during the load window,8.25,°C
+Median interval between changes of the temperature reading (polled every 10 ms),10.000093000000376,ms

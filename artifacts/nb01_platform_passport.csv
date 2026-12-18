@@ -1,0 +1,24 @@
+Property,Value
+Board,Raspberry Pi 5 Model B Rev 1.1
+Processor,4 x Cortex-A76
+Cache L1 Data,"64K, shared by cores 0"
+Cache L1 Instruction,"64K, shared by cores 0"
+Cache L2 Unified,"512K, shared by cores 0"
+Cache L3 Unified,"2048K, shared by cores 0-3"
+Memory,8063 MiB
+Swap,2047 MiB
+Operating system,Debian GNU/Linux 13 (trixie)
+Kernel,6.12.47+rpt-rpi-2712 aarch64
+C compiler,gcc 14.2.0
+Bootloader build,2025/11/05 17:37:18
+Frequency governors,conservative ondemand userspace powersave performance schedutil
+Frequency range,1500-2400 MHz
+Cores isolated from the scheduler,none
+Performance-monitoring unit,1 Arm PMU device(s); perf_event_paranoid = 2
+Hardware random number generator,107d208000.rng
+Locked-memory limit,8192 KiB per process
+Core dumps,limit 0; pattern core
+Power telemetry,12 current and 14 voltage channels
+Thermal sensors,cpu_thermal pwmfan rp1_adc rpi_volt
+Sensor access of the account,member of group video: can read the power telemetry
+Wired network,"up, 1000 Mbit/s"

@@ -1,0 +1,12 @@
+Stage,Dependence on the secret,Median (cycles),IQR (cycles),Relative to one decapsulation (%)
+Reconstruction of the key pair from the seed,"secret, non-linear (seed expansion)",48015.0,108.0,69.88879508602369
+Hash check of the decapsulation key,public,8694.0,26.0,12.65465343075893
+Ciphertext decoding and forward transform,public,4560.0,11.0,6.637361357747955
+Inner product with the secret vector and inverse transform,"secret, linear",2163.0,11.0,3.148379959826497
+Message decoding,"secret, non-linear",316.0,2.0,0.4599574975983232
+Hash G of message and key hash,"secret, non-linear",1056.0,11.0,1.5370731565311053
+Expansion of the public matrix,public,22936.0,91.0,33.38476318011121
+Noise sampling (PRF and binomial sampler),"secret, non-linear",7364.0,14.0,10.718756368082444
+"Matrix-vector products, additions and message embedding","secret, linear",9913.0,15.0,14.428983144595499
+Compression and ciphertext comparison,"secret, non-linear",2926.0,4.0,4.258973537888271
+Rejection hash J and selection,"secret, non-linear",8774.0,26.0,12.771098366859771

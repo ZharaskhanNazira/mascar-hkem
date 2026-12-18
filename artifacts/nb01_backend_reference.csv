@@ -1,0 +1,4 @@
+Operation,Cycles (median of process medians),Lowest process median,Highest process median,Within-process IQR (cycles),"Time (µs, median)",Anchor A (cycles),Ratio to anchor A,Anchor B (cycles),Ratio to anchor B
+Key generation,47940.0,47922.0,47944.0,107.0,20.686,47577.0,1.007629737057822,48382.0,0.9908643710470836
+Encapsulation,54104.0,54081.0,54121.0,110.0,23.278,53846.0,1.0047914422612636,54475.0,0.9931895364846259
+Decapsulation,68627.0,68610.0,68637.0,108.0,29.333,68536.0,1.0013277693474962,69058.0,0.9937588693561934

@@ -1,0 +1,9 @@
+Hypothesis,Statement,Result on reserved data,Verdict
+H1,Outputs identical to the specifications on official vectors and reference records,"4,658 tests and checks, 0 failures (Table 6.2, Table 6.3)",supported
+H2,"In the hybrid service, stored shares cost less CPU per request than derivation for every request","−1.6 % [−1.6, −1.6] on the ten original families (Table 6.6)",supported
+H3,Cost of protection is quantified,Share-based processing costs 1.7 times the unprotected retention under the same controller (Table 6.8); operation-level factors in Notebook 04,descriptive
+H4,No unshared secret; bounded age of stored representations,"0 copies or residual bytes; oldest representation 10.63 ms for a period of 10 ms (Tables 6.10, 6.11)",supported up to the tick lateness
+H5,No timing or telemetry difference between input classes above the detectable size,Telemetry: differences −0.04 mW and −0.07 mW; detectable 2.13 mW (Table 6.16); timing: Table 6.14,supported at the detectable sizes
+H6,The release rule hides the retained state from response times,"AUC 0.542 [0.538, 0.546] with the rule against 0.915 without (Table 6.12)","supported in a weaker form: reduced, not removed; not for the power telemetry"
+H7,The share-wise product on a common chain costs less than independent passes per share,"−22.1 % [−22.1, −22.1] CPU per request, cheaper in 66 of 66 schedules (Table 6.8)",supported
+H8,"No value computed by the frozen share-based operations depends on a long-term secret (simulation, value model)","0 of 1,591,467 samples count in two runs; unprotected controls flagged; transition model: 522 samples, reported without a decision (Table 6.15)",supported under the value model

@@ -1,0 +1,8 @@
+{
+  "collection": "devpower_state_sleep_free",
+  "started_utc": "2026-12-15T21:19:14+00:00",
+  "sha256": {
+    "devpower_state_sleep_free_samples.csv": "d6b8aa10a32d662af0d33dadda46a9826e4a5632148ed2eb231760be0ed3bd80",
+    "devpower_state_sleep_free_blocks.csv": "4b6c804d0f6b4d276006d7db676fa10bbdbcfa0eeffb4587cf2f68872700b4dd"
+  }
+}

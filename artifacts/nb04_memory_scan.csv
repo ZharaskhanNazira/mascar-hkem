@@ -1,0 +1,11 @@
+Scheme,Seed d (copies),Rejection value z (copies),Encoded secret vector (copies),Decoded secret vector (copies),Scalar of the curve key (copies),Any unshared copy
+Reconstruction from the seed,1,1,0,0,1,yes
+Expanded key,0,1,1,0,1,yes
+Permanently expanded state,0,1,0,1,1,yes
+"Bounded retention, 10 ms lifetime",1,2,0,1,1,yes
+Key encrypted in memory,0,0,0,0,0,no
+Secret-memory mapping,0,1,1,0,1,yes
+"Shares stored, no refresh",0,0,0,0,0,no
+"Shares stored, refresh at every use",0,0,0,0,0,no
+"Masked, secret vector from the seed",0,0,0,0,0,no
+"Masked, full reconstruction",0,0,0,0,0,no

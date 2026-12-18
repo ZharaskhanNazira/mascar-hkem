@@ -1,0 +1,7 @@
+Configuration,"CPU per request (µs), mean","CPU per request (µs), SD",Requests with a retained record (%),Memory for public records (KiB)
+Library call,395.03205,0.3995461834285338,0.0,0.0
+"Unprotected, records of all keys kept",207.78364545454545,0.40257570379583757,100.0,770.0
+"Unprotected, records under the budget",318.9501717171717,61.42246723183214,44.874242424242425,68.17708333333333
+"Share-based, no record kept",627.0177242424242,0.4108977623394608,0.0,0.0
+"Share-based, records of all keys kept",425.56199545454547,0.43265413702716904,100.0,770.0
+"MaSCAR-HKEM, encapsulation",536.8520782828283,61.43921539255849,44.874242424242425,68.17708333333333

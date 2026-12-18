@@ -1,0 +1,10 @@
+Revision,Mode,Function,Test type,Tests
+FIPS203,encapDecap,decapsulation,VAL,10
+FIPS203,encapDecap,decapsulationKeyCheck,VAL,10
+FIPS203,encapDecap,encapsulation,AFT,25
+FIPS203,encapDecap,encapsulationKeyCheck,VAL,10
+FIPS203,keyGen,keyGen,AFT,25
+FIPS203-tr1,encapDecap,decapsulation,VAL,20
+FIPS203-tr1,encapDecap,decapsulationKeyCheck,VAL,10
+FIPS203-tr1,encapDecap,encapsulation,AFT,25
+FIPS203-tr1,encapDecap,encapsulationKeyCheck,VAL,10

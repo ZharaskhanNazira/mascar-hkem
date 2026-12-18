@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_nonstationary",
+  "started_utc": "2026-12-15T20:04:02+00:00",
+  "sha256": {
+    "dev_stage2_nonstationary.csv": "fec4d0627ecbeaaf1617525f78fa825e521318ac5eff237affe602114b50353c",
+    "dev_stage2_nonstationary_requests.csv": "0639a8002c0fc5d8b3b5d6ecc81a602d83d57fd27270e744aea43f5586de431d"
+  }
+}

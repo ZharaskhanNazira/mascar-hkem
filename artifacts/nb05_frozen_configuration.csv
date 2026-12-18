@@ -1,0 +1,16 @@
+Element,Frozen value,Chosen by
+Format of the stored shares,three stored shares,component criterion (Table 5.7)
+Readings covered by Proposition 1,"more than 10 ms apart, plus the tick lateness","Proposition 1, Table 5.1"
+Working shares in a call,"2, from a freshly masked working pair",first-order core (Notebook 04)
+Retention rule,"value density, half-life 32 requests",selection rule on stage 1 (Table 5.4)
+Refresh,"on a time base, period 10 ms",fixed in advance as a security parameter
+Lifetime of unused share state,"10 periods (100 ms), counted from the last use",break-even rule (Table 5.3) and selection rule
+Release of replies,"620 µs after processing began, waiting asleep","component criterion (Tables 5.7, 5.10)"
+Byte budgets evaluated,"32 KiB, 64 KiB, 128 KiB",search space
+Share processing,one share after the other,Table 5.18
+Encapsulation,"share-based, public records under the same controller",Table 5.13
+Classical component,curve GC256B; scalar stored in the same share format and refreshed at the same tick; product share-wise on a common doubling chain,component criterion (Table 5.7)
+Session key,"hash function of GOST R 34.11-2012 over both shared secrets, the ephemeral point, the public point and a label",profile of the work
+Order of evaluation in masked gadgets,fixed in the source and verified on the binary,"Notebook 04, Tables 4.4 and 4.6"
+Optional profiles,busy waiting; refresh at use in addition,"reported with their cost, not part of the default"
+Configurations tried on development data,43,all listed in the trials file

@@ -1,0 +1,8 @@
+{
+  "collection": "locked_hotcold",
+  "started_utc": "2026-12-15T22:40:15+00:00",
+  "sha256": {
+    "locked_hotcold.csv": "e5e7ef8df0a317d76c906bfc2e894ebfac7ae435f81af5853e2e37db681e9438",
+    "locked_hotcold_requests.csv": "62f121cbe8ad6ba421ef6e09daaad960676672bd7abb46c406849f1ab7a4d720"
+  }
+}

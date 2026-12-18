@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_uniform",
+  "started_utc": "2026-12-15T19:41:43+00:00",
+  "sha256": {
+    "dev_stage2_uniform.csv": "fa9a84e26de9d245c87d1f5e1288f9a3d35feaafd53e31f77d0e40167a16f10b",
+    "dev_stage2_uniform_requests.csv": "bce35418d03d4d64ebd8977488581e203926e12d46d588a14b6fe3d494ed1a16"
+  }
+}

@@ -1,0 +1,12 @@
+Path,Comparison,Calls per class,Difference (cycles),"t, below P95",SD (cycles),Detectable difference (cycles)
+"Decapsulation of the lattice component, frozen share-based path","Identical classes, copies of one fixed ciphertext (A/A control)",100000,-3.404,-0.213,1770.932,45.133039451762336
+"Decapsulation of the lattice component, frozen share-based path",Fixed versus random valid ciphertexts,100000,-6.322,-0.796,1773.026,45.1864060319653
+"Decapsulation of the lattice component, frozen share-based path",Valid versus invalid ciphertexts,100000,-13.17,-1.879,1774.407,45.221601470007464
+"Decapsulation of the lattice component, frozen share-based path",Positive control: a chain of multiplications added to one class,100000,286.557,24.323,1786.407,45.527427144522996
+"Encapsulation of the lattice component, share-based","Identical classes, copies of one fixed message (A/A control)",100000,5.719,0.983,979.907,24.973393269791316
+"Encapsulation of the lattice component, share-based",Fixed versus random messages,100000,7.104,2.161,978.053,24.92614320307867
+"Encapsulation of the lattice component, share-based",Positive control: a chain of multiplications added to one class,100000,303.77,23.059,1148.352,29.26629374843878
+"Product on the curve, share-wise on a common chain","Identical classes, one fixed point and one fixed scalar (A/A control)",20000,-3.628,-1.411,237.194,13.51703372671821
+"Product on the curve, share-wise on a common chain",Fixed versus random valid points,20000,3.597,0.758,228.127,13.000330332871174
+"Product on the curve, share-wise on a common chain",Fixed versus random scalars,20000,2.821,0.579,250.393,14.26920843669803
+"Product on the curve, share-wise on a common chain",Positive control: a chain of multiplications added to one class,20000,302.392,108.264,261.756,14.916754556063186

@@ -1,0 +1,119 @@
+# Experiment configuration (2026-12-15). Values are read by the notebooks; nothing is hard-coded twice.
+run_id: run01
+method_name: MaSCAR-HKEM
+parameter_set: ML-KEM-768
+
+hybrid:                          # classical component of the hybrid profile
+  curve: "GOST R 34.10-2012, 256-bit curve with prime group order (CryptoPro-A / TC26 256-bit set B)"
+  curve_short: GC256B
+  p: "0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFD97"   # 2^256 - 617
+  a: -3
+  b: 166
+  q: "0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF6C611070995AD10045841B09B761B893"
+  gx: 1
+  gy: "0x8D91E471E0989CDA27DF505A453F2B7635294F2DDF23E3B122ACC99C9E9F1E14"
+  hash: "GOST R 34.11-2012, 256-bit digest"
+  combiner_label: "MaSCAR-HKEM/ML-KEM-768+GC256B/v1"
+  reference_vectors: {field: 400, scalar: 300, multiplication: 60, library_agreement: 200, hash_lengths: 149}
+
+analysis_seed: 20261215          # seed of resampling and randomised orders on the workstation
+
+board:
+  ssh_alias: nazira-pi
+  remote_root: /home/research/Second_Article
+  library_source_root: /home/research/Nazira_Crystals-Cyber   # a folder on the board that holds Native/vendor/mlkem-native
+  measure_core: 3                # core that runs the measured program
+  sampler_core: 1                # core that runs the telemetry sampler
+  observer_core: 2               # core that runs the local timing observer
+  governor: performance
+  frequency_khz: 2400000
+
+compiler:
+  cc: gcc
+  flags: "-O3 -std=c11 -Wall -Wextra -march=armv8.2-a+crypto"   # same flags as for SCAR-MLKEM
+
+seed_namespaces:                 # disjoint from every seed used for SCAR-MLKEM (up to 7 400 000)
+  audit: [10000000, 10999999]
+  development: [11000000, 11999999]
+  telemetry_development: [12000000, 12999999]
+  simulation_development: [13000000, 13999999]
+  excluded: [17000000, 19999999]         # examined in an earlier design iteration: not used for confirmation
+  confirmation_locked: [23000000, 23999999]
+  telemetry_confirmation_a: [24000000, 24499999]
+  telemetry_confirmation_b: [24500000, 24999999]
+  simulation_confirmation: [25000000, 25999999]
+  supplementary: [26000000, 26999999]
+
+workload:
+  families: [uniform, poisson, zipf, bursty, periodic, nonstationary, abrupt, thrashing, hotcold, varying_contexts]
+  added_families: [dutycycle]    # groups of requests separated by silences of 30-240 ms
+  contexts: 64
+  requests: 1000
+  base_interval_us: 1000           # the hybrid operation of the slowest scheme fits into the mean interval
+
+audit:                           # Notebook 01
+  timer_samples: 1000000
+  reference_iterations: 20000
+  reference_process_repeats: 5
+  telemetry_idle_s: 10
+  telemetry_load_s: 10
+  thermal_poll_hz: 100
+  schedule_seeds_per_family: 5
+  reuse_windows_ms: [10, 50, 100, 500, 1000]
+
+statistics:
+  bootstrap_resamples: 10000
+  confidence_level: 0.95
+  multiplicity: holm
+  component_tolerance_relative: 0.02     # epsilon of the component retention criterion
+  leakage_alpha: 0.001
+  leakage_power: 0.9
+
+data:
+  raw_size_limit_gb: 5
+
+reference_anchors_cycles:        # published project measurements on Raspberry Pi 5, used only as a sanity check
+  source_a: {name: "mlkem-native CI, 2026-11-15", keygen: 47577, encaps: 53846, decaps: 68536}
+  source_b: {name: "eBACS pi5, supercop-20261018 (median)", keygen: 48382, encaps: 54475, decaps: 69058}
+
+threat:                          # Notebook 02
+  stage_samples: 20000
+  input_samples_per_class: 100000
+  state_samples: 40000
+  telemetry_blocks_per_class: 150
+  telemetry_block_s: 1.0
+  telemetry_guard_s: 0.2
+  state_rate_hz: 4000
+  permutations: 10000
+
+sessions:                        # Notebooks 03-06
+  profile: hybrid                # every scheme serves the hybrid operation; the lattice component alone is a stated variant
+  development_seeds_per_family: 3
+  confirmation_seeds_per_family: 6
+  arena_bytes: [32768, 65536, 131072]    # byte budgets of the retained state, as listed in the search space
+  cost_iterations: 20000
+
+protected:                       # Notebooks 04-06
+  timing_plain_per_class: 100000
+  timing_masked_per_class: 50000
+  timing_curve_per_class: 20000
+  scan_requests: 200
+
+simulation:                      # instruction-level leakage simulation of the compiled program (Notebooks 02, 04, 06)
+  threshold: 4.5                 # |t| of the fixed-against-random test
+  development_trials: 100        # per run, both classes together; two independent runs per operation
+  confirmation_trials: 160
+  control_trials: 60             # unprotected operations as positive controls
+
+method:                          # fixed inputs of the proposed method; the remaining choices are made in Notebook 05
+  period_ms: 10                  # no stored representation older than this; the lifetime bound of SCAR-MLKEM
+
+confirmation:                    # Notebook 06
+  telemetry_blocks_per_class: 222        # the detectable difference follows from the block noise measured in each campaign
+  state_rate_hz: 1187                    # hybrid operation; not a multiple of the 200 Hz of the telemetry sampler (5.935 requests per sample)
+  timing_per_class: 100000
+
+supplementary:                   # comparison at equal memory and telemetry by processing path, planned in advance
+  equal_memory_arena_bytes: [32768, 65536, 131072, 262144, 524288]
+  idle_baseline_s: 60
+

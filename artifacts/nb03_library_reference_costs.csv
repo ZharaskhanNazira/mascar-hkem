@@ -1,0 +1,8 @@
+Operation of the library,Library (cycles),"Counterpart of this work, unprotected (cycles)",This work relative to the library
+"ML-KEM-768, decapsulation",230061.0,68541.0,0.2979253328465059
+"ML-KEM-768, encapsulation",150616.0,53986.0,0.35843469485313645
+"Hybrid of ML-KEM-768 with X25519, decapsulation",634711.0,692886.0,1.0916558874826496
+"Hybrid of ML-KEM-768 with P-256, decapsulation",638126.0,692886.0,1.0858137734553992
+Key agreement on X25519,396593.0,644712.0,1.6256262717697993
+Key agreement on P-256,384104.0,644712.0,1.6784829108783037
+"Scalar multiplication on the curve of this work, generic arithmetic",1916365.0,644712.0,0.33642442854049204

@@ -1,0 +1,7 @@
+Locking 64 KiB into physical memory (mlock)	available	limit of 8192 KiB per process
+Excluding a region from core dumps (MADV_DONTDUMP)	available	accepted
+Wiping a region in child processes (MADV_WIPEONFORK)	available	accepted
+Making the process non-dumpable (PR_SET_DUMPABLE)	available	accepted
+Disabling core dumps of the process (RLIMIT_CORE)	available	accepted
+Memory removed from the kernel direct map (memfd_secret)	available	accepted
+Zeroization the compiler may not remove (explicit_bzero)	available	provided by the C library

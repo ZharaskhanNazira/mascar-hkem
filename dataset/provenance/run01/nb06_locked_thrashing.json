@@ -1,0 +1,8 @@
+{
+  "collection": "locked_thrashing",
+  "started_utc": "2026-12-15T22:32:06+00:00",
+  "sha256": {
+    "locked_thrashing.csv": "6911c4cdc4367852e5faf6bb3e3e0ca869226aebbc84097509e21316fa003191",
+    "locked_thrashing_requests.csv": "1f489db6efdb6e6fbbcffc8a938fc45360b20a5683799151bb27858a7d3e1b6a"
+  }
+}

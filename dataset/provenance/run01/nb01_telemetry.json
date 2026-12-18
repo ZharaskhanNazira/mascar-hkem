@@ -1,0 +1,10 @@
+{
+  "collection": "telemetry",
+  "started_utc": "2026-12-15T15:02:14+00:00",
+  "sha256": {
+    "telemetry_pair.csv": "e9d32aa23928e1c4cf6ea4db927dc1a1d5c4c0565143301092bccb801cf37d0b",
+    "thermal_poll.csv": "3eeb8e6996d7cb02e9217b982cc50cd6316199f84021d7b6efb3682e983951bf",
+    "telemetry_load_window.csv": "9bb4a1440e6ecdeda800826eebb666e8bcd227ee882ddbcf4671db54158b8cec",
+    "telemetry_full.csv": "af91616a8cf6a6f1944e2dea11e06352732e7a6e07174ff11af73126fe352fce"
+  }
+}

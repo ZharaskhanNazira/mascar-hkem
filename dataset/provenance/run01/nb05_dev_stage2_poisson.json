@@ -1,0 +1,8 @@
+{
+  "collection": "dev_stage2_poisson",
+  "started_utc": "2026-12-15T19:46:13+00:00",
+  "sha256": {
+    "dev_stage2_poisson.csv": "327a022f0072752e63f92422f3d0dcd5e53d404155a66708c01fdb34ebe2c4fa",
+    "dev_stage2_poisson_requests.csv": "21bffb4bf30a2430e1a4e3aff3fe6eb52f2758498beb1fd90dfc200cb825b94b"
+  }
+}

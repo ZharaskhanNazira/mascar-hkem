@@ -1,0 +1,16 @@
+record,target,trials_fixed,trials_random,steps,sites,variable_sites,variable_steps,points_secret,points_output,max_t_value_secret,max_t_transition_secret,flagged_value_secret,flagged_transition_secret,max_t_value_output,max_t_transition_output,flagged_value_output,flagged_transition_output,address_of_main
+summary,ec,80,80,998293,4560,32,32,965510,32751,5.238,5.023,6,8,16.521,12.613,18,18,5555f8201840
+point,5555f8218390,239,5.012,0.284
+point,5555f82183a8,147,0.251,4.536
+point,5555f8206c64,2213,2.107,4.958
+point,5555f8206c84,958,0.734,4.535
+point,5555f8206c88,2978,0.670,5.023
+point,5555f8206c94,233,4.580,1.439
+point,5555f8206d24,602,4.580,0.669
+point,5555f8206d74,1547,5.238,1.375
+point,5555f8206d78,4123,0.431,4.547
+point,5555f820e0b4,436,4.986,2.167
+point,5555f820e0e0,214,0.309,4.563
+point,5555f820e130,22,4.822,1.581
+point,5555f820e300,214,0.321,4.577
+point,5555f821441c,100,3.261,4.596

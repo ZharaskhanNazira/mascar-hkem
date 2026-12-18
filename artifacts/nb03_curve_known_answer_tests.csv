@@ -1,0 +1,7 @@
+Records,Checks passed,Checks failed
+Field arithmetic,1600,0
+Scalar arithmetic and sharings,900,0
+"Scalar multiplication, exact reference",484,0
+"Key agreement, industrial library",800,0
+Rejection of invalid points,3,0
+Hash function,151,0

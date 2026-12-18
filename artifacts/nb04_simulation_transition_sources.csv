@@ -1,0 +1,4 @@
+Enclosing function,Innermost function,Instructions,Samples flagged in both runs
+mc_permute_sequential,mc_permute_sequential,10,131
+mc_carry,mc_bxor,6,120
+mc_decaps_inner,mc_mxor,1,1

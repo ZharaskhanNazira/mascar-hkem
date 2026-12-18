@@ -1,0 +1,10 @@
+Operation,Transition model: run 1,Transition model: run 2,Transition model: both runs,Samples handling the designated output,"Output samples flagged, value model"
+"Refresh and working pair of the stored lattice shares, two stored shares",0,0,0,0,0
+"Refresh and working pair of the stored lattice and byte shares, three stored shares",0,0,0,0,0
+"Refresh and working pair of the stored scalar shares, two stored shares",0,1,0,0,0
+"Refresh and working pair of the stored scalar shares, three stored shares",0,0,0,0,0
+Masked derivation of the secret vector from the seed,155,183,32,8,0
+Masked decapsulation of the lattice component,986,933,220,906,2
+"Product on the curve, share-wise on a common chain",7,13,0,32751,29
+"Product on the curve, independent passes per share",15,14,0,32722,22
+Control: masked derivation compiled without the order barrier,733,767,160,8,0

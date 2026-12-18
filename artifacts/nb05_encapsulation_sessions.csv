@@ -1,0 +1,7 @@
+Configuration,CPU per request (µs),Requests with a retained record (%),Memory for public records (KiB),Mask randomness per request (KiB)
+Library call,395.1144212121212,0.0,0.0,0.0
+"Unprotected, records of all keys kept",207.7498515151515,100.0,770.0,0.0
+"Unprotected, records under the budget",318.8856535353535,44.91414141414141,68.17708333333333,0.0
+"Share-based, no record kept",626.9973090909091,0.0,0.0,52.48439571496212
+"Share-based, records of all keys kept",425.6013606060606,100.0,770.0,52.48440163352272
+"Share-based, records under the budget",536.8053555555556,44.91414141414141,68.17708333333333,52.48439966066919

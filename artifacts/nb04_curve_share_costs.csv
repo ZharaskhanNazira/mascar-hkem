@@ -1,0 +1,13 @@
+Evaluation,Median (cycles),Random bytes per call,Relative to the unprotected pass
+One pass over an unshared scalar (unprotected reference),607075.0,0.0,1.0
+One pass over a scalar blinded by a 128-bit multiple of the group order,907186.0,16.0,1.4943557221101182
+"Independent passes per share, two shares",1193260.0,0.0,1.9655890952518222
+"Independent passes per share, three shares",1776745.0,0.0,2.9267306346003377
+"Share-wise on a common doubling chain, two shares",832905.0,32.0,1.3719968702384384
+"Share-wise on a common doubling chain, three shares",1023547.0,32.0,1.6860305563562987
+Doubling chain of a point (no secret involved),450815.0,0.0,0.7426018202034345
+Evaluation of two shares on a given chain,382004.0,0.0,0.629253387143269
+Refresh of two stored scalar shares,147.0,32.0,0.0002421447102911502
+Working pair from two stored scalar shares,152.0,32.0,0.0002503809249269036
+Refresh of three stored scalar shares,258.0,64.0,0.00042498867520487585
+Working pair from three stored scalar shares,185.0,32.0,0.0003047399415228761

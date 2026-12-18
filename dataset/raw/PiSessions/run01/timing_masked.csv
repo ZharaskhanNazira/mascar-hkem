@@ -1,0 +1,5 @@
+test,n_per_class,mean_class0_cycles,mean_class1_cycles,difference_cycles,t_all,t_cropped,crop_cycles,sd_cropped_cycles
+"Identical classes, copies of one fixed ciphertext (A/A control)",50000,318307.860,318317.313,9.453,0.817,0.510,320289,1786.043
+"Fixed versus random valid ciphertexts",50000,318366.552,318348.508,-18.044,-1.572,-1.455,320310,1767.972
+"Valid versus invalid ciphertexts",50000,318362.876,318359.178,-3.698,-0.320,0.222,320333,1784.124
+"Positive control: a chain of multiplications added to one class",50000,318363.421,318659.730,296.309,25.748,18.697,320496,1788.357

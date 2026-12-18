@@ -1,0 +1,8 @@
+{
+  "collection": "pathpower_masked",
+  "started_utc": "2026-12-16T03:06:53+00:00",
+  "sha256": {
+    "pathpower_masked_samples.csv": "8118ca476bb05e2ac96d61fb1bac7bfa5c61844498e51fbd81644c6081cd9761",
+    "pathpower_masked_blocks.csv": "021de2a4097bd3ca4a6435094557f9e3af61e24ca029cf35e121354c86f26533"
+  }
+}

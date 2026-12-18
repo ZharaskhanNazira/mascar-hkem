@@ -1,0 +1,13 @@
+operation,iterations,median_cycles,p25_cycles,p75_cycles,mean_cycles
+"ML-KEM-768: key generation",5000,209024,208489,209580,209075.9
+"ML-KEM-768: encapsulation",5000,150616,150431,150883,150657.6
+"ML-KEM-768: decapsulation",5000,230061,229510,230403,229970.5
+"Hybrid X25519 with ML-KEM-768: key generation",5000,352355,351819,352925,352419.7
+"Hybrid X25519 with ML-KEM-768: encapsulation",5000,689721,689275,690121,689694.1
+"Hybrid X25519 with ML-KEM-768: decapsulation",5000,634711,634348,635251,634798.4
+"Hybrid P-256 with ML-KEM-768: key generation",5000,313705,313016,314453,313872.4
+"Hybrid P-256 with ML-KEM-768: encapsulation",5000,646553,645990,647286,646836.3
+"Hybrid P-256 with ML-KEM-768: decapsulation",5000,638126,637884,638443,638242.0
+"Key agreement on X25519",5000,396593,396209,396957,396584.4
+"Key agreement on P-256",5000,384104,383988,384243,384146.5
+"Scalar multiplication on the GOST curve, generic arithmetic of the library",5000,1916365,1914956,1917885,1916462.5

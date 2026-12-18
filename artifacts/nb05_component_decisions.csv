@@ -1,0 +1,11 @@
+Component,Target dimension,Target with and without the component,Cost of keeping it (CPU),Decision
+C2 Retention of stored shares,CPU per request against the comparator,"−1.7 % [−1.8, −1.7]","−1.7 % [−1.8, −1.7]",kept
+C3 Value-density controller,CPU per request against whole key states by recency,"−1.3 % [−1.3, −1.2]","−1.3 % [−1.3, −1.2]",kept
+C4 Third stored share,Spacing of readings covered by Proposition 1 (Table 5.1),"one period with three shares, two periods with two","explicit +0.9 % [+0.9, +0.9]; as a seed +1.3 % [+1.3, +1.3]",kept: three explicit shares
+C5 Refresh on a time base,Oldest stored representation (ms),"10.6 with, 3,701 without","+1.0 % [+1.0, +1.0]",kept
+Refresh at use in addition,Oldest stored representation (ms),bounded by the period either way,"+0.5 % [+0.5, +0.5]","not added: no gain on the target, cost only"
+C6 Break-even lifetime,"Retained state, time average (relative change without the lifetime)","+2.1 % [+2.1, +2.2]","−0.1 % [−0.1, −0.1]",kept
+"C7 Release, sleeping",Response time against retained state (Section 7),see Table 5.10,"+0.4 % [+0.4, +0.5]",kept
+"C7 Release, busy waiting",Response time and telemetry against retained state,see Tables 5.10 and 5.16,"+18.4 % [+18.4, +18.5]",optional profile: exceeds the tolerance
+C9 Share-wise product on a common chain,CPU per request against independent passes per share,"−22.1 % [−22.1, −22.1]","−22.1 % [−22.1, −22.1]",kept
+Hash function of the combiner,CPU per request with SHA3-256 instead of the hash function of GOST R 34.11-2012,"−0.8 % [−0.9, −0.8]","−0.8 % [−0.9, −0.8]",hash function of the national standard kept: it defines the profile; the difference is reported

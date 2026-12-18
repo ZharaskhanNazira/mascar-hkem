@@ -1,0 +1,8 @@
+{
+  "collection": "locked_nonstationary",
+  "started_utc": "2026-12-15T22:15:50+00:00",
+  "sha256": {
+    "locked_nonstationary.csv": "e81107de86d05fa7d1248a790dfd268ae452878c36d6ddd1214166366f9ba5e6",
+    "locked_nonstationary_requests.csv": "7c91fc24239e63173f8c13c52dadc6ecbda0398cd4e98024656098f5afa5d6a7"
+  }
+}

@@ -1,0 +1,47 @@
+# Design space explored on development sessions only (Notebook 05).
+# Every compared configuration receives the same schedules, seeds, compiler flags, core and frequency setting.
+
+proposed_method:
+  shares_at_rest: [2, 3, "3c"]                        # "3c": third share kept as a 32-byte seed
+  refresh_policy: [none, use, use_periodic, periodic]  # "periodic": refresh on a time base only
+  refresh_period_ms: [1, 5, 10, 50]
+  lifetime_periods: [1, "break_even", "2 x break_even", unbounded]   # break_even = ceil(derivation cost / refresh cost)
+  lifetime_rule: [sliding, fixed]
+  arena_bytes: [32768, 65536, 131072]
+  retention_rule: [lru, density]                       # "density": decayed request count x rebuild cost per byte
+  density_halflife_requests: [8, 16, 32, 64, 128]
+  release: [none, constant_duration]                   # constant duration counted from the start of processing
+  release_wait: [sleep, busy]
+  share_processing: [sequential, parallel_with_register_clearing]
+  retained_tiers: [public_only, public_and_secret]
+  curve_evaluation: [shared_chain, independent_passes]   # how the product with a shared scalar is computed
+  combiner_hash: [streebog256, sha3_256]
+  release_us: "smallest multiple of 10 us above the 99.9th percentile of the processing time on development schedules"
+
+selection_rule:
+  primary: "lowest CPU per request among configurations that satisfy every security constraint"
+  security_constraints:
+    - "no unshared secret vector after import"
+    - "representation age not above the idle refresh period plus the measured lateness bound"
+    - "known-answer tests pass"
+  tie_break: [lower_random_bytes, lower_peak_memory, shorter_lifetime]
+  tolerance_relative: 0.005
+
+budget:
+  sessions_per_configuration_and_block: 1
+  blocks: "families x arena sizes x development seeds, identical for all configurations"
+  failed_process_policy: "retained and reported; never replaced"
+
+competitors:               # no free parameters beyond those of their published or documented form
+  - seed_only
+  - expanded_key_per_call
+  - permanently_expanded_state
+  - scar_mlkem_retention_rule
+  - share_storage_without_refresh
+  - share_storage_refresh_on_use
+  - in_memory_shielded_key
+  - secret_memory_mapping
+  - masked_decapsulation_from_seed
+  - curve_scalar_additive_splitting_independent_passes
+  - curve_scalar_blinding_128_bit
+  - industrial_library_reference_costs

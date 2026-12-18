@@ -1,0 +1,8 @@
+{
+  "collection": "power_aa",
+  "started_utc": "2026-12-15T15:11:46+00:00",
+  "sha256": {
+    "power_aa_samples.csv": "4ae51ec057a7caecc0268fedf1215e08c5671b13072f1054773a26900360f987",
+    "power_aa_blocks.csv": "643ada0ff29aab4a36fb7bfe5ce624ffd62234f4d6969aa2173328193b0988fe"
+  }
+}

@@ -1,0 +1,4 @@
+test,n_per_class,mean_class0_cycles,mean_class1_cycles,difference_cycles,t_all,t_cropped,crop_cycles,sd_cropped_cycles
+"Identical classes, copies of one fixed message (A/A control)",50000,158952.364,158963.264,10.900,1.339,0.813,162547,977.114
+"Fixed versus random messages",50000,158928.931,158918.990,-9.942,-1.216,-1.048,162528,991.990
+"Positive control: a chain of multiplications added to one class",50000,158934.180,159232.076,297.896,36.504,14.813,162673,1151.126

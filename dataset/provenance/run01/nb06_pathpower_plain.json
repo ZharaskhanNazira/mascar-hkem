@@ -1,0 +1,8 @@
+{
+  "collection": "pathpower_plain",
+  "started_utc": "2026-12-16T02:59:20+00:00",
+  "sha256": {
+    "pathpower_plain_samples.csv": "57c3fa2ed008ae81d77c2dd14ca69760f74bb5c2a3e565b88ffab33713e0b216",
+    "pathpower_plain_blocks.csv": "e4daf6c775d9d58247359421dd1592f28e1e384ec8d5bcfa1563951e5fb98002"
+  }
+}

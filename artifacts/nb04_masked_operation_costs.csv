@@ -1,0 +1,5 @@
+Operation,Median (cycles),Mean (cycles),Random bytes per call,Unprotected counterpart,Factor
+Masked decapsulation,318250.0,317409.8,109648.0,Unprotected decapsulation with a retained public record,8.737283983241669
+Masked encapsulation,159020.0,159424.7,53712.1,Unprotected encapsulation with a retained public record,7.585692194228345
+Masked key generation,153156.0,154186.3,46272.0,Unprotected key generation,3.226478306178564
+Masked derivation of the secret vector from the seed,67086.0,67953.4,25536.0,Unprotected key generation,1.421982179552103
